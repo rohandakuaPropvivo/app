@@ -14,7 +14,7 @@ import { StatusBar } from 'expo-status-bar';
 import { Ionicons } from '@expo/vector-icons';
 import { useTimerStore } from '../store/timerStore';
 import { NotificationService } from '../services/notificationService';
-import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
+import { useKeepAwake } from 'expo-keep-awake';
 
 export default function TimerScreen() {
   const router = useRouter();
