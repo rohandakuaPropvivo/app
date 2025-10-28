@@ -43,7 +43,7 @@ export default function TimerScreen() {
     }, 1000);
 
     return () => clearInterval(interval);
-  }, [isRunning]);
+  }, [isRunning, getTodayFormatted, checkDateChange]);
 
   // Handle app state changes (foreground/background)
   useEffect(() => {
