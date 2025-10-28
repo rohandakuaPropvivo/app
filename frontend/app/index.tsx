@@ -72,13 +72,7 @@ export default function TimerScreen() {
   };
 
   // Keep screen awake when timer is running
-  useEffect(() => {
-    if (isRunning) {
-      activateKeepAwakeAsync();
-    } else {
-      deactivateKeepAwake();
-    }
-  }, [isRunning]);
+  useKeepAwake();
 
   const handleStart = () => {
     startTimer();
