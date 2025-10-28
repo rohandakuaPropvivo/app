@@ -21,6 +21,12 @@ export class NotificationService {
 
   static async initialize() {
     try {
+      // Skip on web platform
+      if (Platform.OS === 'web') {
+        console.log('Notifications not fully supported on web');
+        return false;
+      }
+
       // Request permissions
       const { status: existingStatus } = await Notifications.getPermissionsAsync();
       let finalStatus = existingStatus;
