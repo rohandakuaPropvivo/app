@@ -8,8 +8,14 @@
     "scheme": "frontend",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
     "ios": {
       "supportsTablet": true,
+      "bundleIdentifier": "com.timetracker.app",
       "infoPlist": {
         "UIBackgroundModes": [
           "fetch",
@@ -30,7 +36,7 @@
         "FOREGROUND_SERVICE",
         "WAKE_LOCK"
       ],
-      "package": "com.rohandakuayt1.frontend"
+      "package": "com.timetracker.app"
     },
     "web": {
       "bundler": "metro",
