@@ -70,11 +70,6 @@ export default function TimerScreen() {
     }
   };
 
-  // Keep screen awake when timer is running (mobile only)
-  if (isRunning && Platform.OS !== 'web') {
-    useKeepAwake();
-  }
-
   const handleStart = () => {
     startTimer();
     NotificationService.showTimerNotification(getTodayFormatted());
