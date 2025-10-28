@@ -1,5 +1,9 @@
 # ⚡ Quick Start - Build APK
 
+## ✅ ISSUE FIXED: Splash Icon
+
+The splash icon error has been fixed! The app is now ready to build.
+
 ## TL;DR - Fast Track to APK
 
 ```bash
@@ -15,7 +19,7 @@ eas login
 # 4. Configure build
 eas build:configure
 
-# 5. Build APK
+# 5. Build APK (choose 'preview' profile when prompted)
 eas build --platform android --profile preview
 
 # 6. Wait 5-15 minutes, then download from expo.dev
@@ -27,6 +31,27 @@ eas build --platform android --profile preview
 2. **15 minutes**: For build to complete
 3. **Internet**: Build happens in cloud
 
+## Build Profiles
+
+When running `eas build:configure`, it will create an `eas.json` file. You can accept defaults or use this configuration:
+
+```json
+{
+  "build": {
+    "preview": {
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "production": {
+      "android": {
+        "buildType": "aab"
+      }
+    }
+  }
+}
+```
+
 ## After Build Completes
 
 1. Go to https://expo.dev
@@ -34,10 +59,11 @@ eas build --platform android --profile preview
 3. Download your APK
 4. Install on Android device
 
-## Files Created
+## Common Build Issues (Already Fixed!)
 
-- **Location**: `/app/BUILD_APK_GUIDE.md` - Detailed guide
-- **Location**: `/app/QUICK_START.md` - This file
+✅ **Splash icon error** - FIXED: Updated app.json to use correct image path
+✅ **Package configuration** - FIXED: Updated to `com.timetracker.app`
+✅ **All assets present** - VERIFIED: All required images exist
 
 ## App Features (Already Built ✓)
 
